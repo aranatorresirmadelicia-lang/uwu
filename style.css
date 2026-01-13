@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background:
+    linear-gradient(rgba(199, 13, 41, 0.884), rgba(133, 9, 0, 0.979)),
+    url("fondo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  font-family: Arial, sans-serif;
+}
+
+/* ===== TÍTULO ===== */
+.titulo h1 {
+  font-family: "Sunday Midnight", cursive;
+  color: #55130b;
+  margin: 0;
+  line-height: 2;
+}
+
+.titulo h1:first-child {
+  font-size: 22px;
+}
+
+.titulo h1:last-child {
+  font-size: 25px;
+}
+
+/* ===== TEXTO ===== */
+p {
+  font-family: "Simple Handmade", "Manuscrito", Arial, sans-serif;
+  font-size: 18px; /* 20 era muy grande en móvil */
+  margin: 10px 0;
+}
+
+/* ===== TARJETA ===== */
+.card {
+  background: white;
+  padding: 26px;
+  border-radius: 20px;
+  text-align: center;
+
+  width: 90%;
+  max-width: 360px;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== BOTÓN ===== */
+button {
+  margin-top: 18px;
+  padding: 12px 22px;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  background-color: #aa0d25;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #55130b;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+#gato {
+  display: none;
+  margin-top: 20px;
+  width: 180px;
+}
+
+/* ===== AJUSTES MÓVIL ===== */
+@media (max-width: 480px) {
+  .titulo h1:first-child {
+    font-size: 20px;
+  }
+
+  .titulo h1:last-child {
+    font-size: 26px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  button {
+    font-size: 15px;
+    padding: 10px 20px;
+  }
+}
+
+#confetti {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+#mensaje {
+  text-align: center;
+  font-size: 20px;
+  margin-top: 10px;
+}
